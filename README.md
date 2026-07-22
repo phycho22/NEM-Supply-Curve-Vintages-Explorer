@@ -2,8 +2,8 @@
 
 NEM Curve Vintage Explorer is a local Windows desktop research application for
 historical P5 and P30 **regional price-response curves**. The launcher supports the
-five NEM regions: NSW1 (New South Wales, including the ACT), QLD1, VIC1, SA1, and
-TAS1. For one selected region and fixed delivery interval, it shows the curve
+five NEM regions: NSW, QLD, VIC, SA, and
+TAS. For one selected region and fixed delivery interval, it shows the curve
 vintages that were eligible at an exact five-minute decision state before delivery.
 
 The application answers this question:
