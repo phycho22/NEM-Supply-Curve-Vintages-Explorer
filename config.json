@@ -1,0 +1,16 @@
+{
+  "region_id": "NSW1",
+  "default_delivery_date": "2026-01-10",
+  "data_dir": "./data",
+  "database_path": "processed/nem_curve_explorer.sqlite3",
+  "raw_cache_path": "raw",
+  "manifest_path": "manifests",
+  "log_path": "logs",
+  "source_catalog": {
+    "nemweb_base_url": "https://nemweb.com.au",
+    "mmsdm_archive_url": "https://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/"
+  },
+  "http_timeout_seconds": 60,
+  "retry_count": 3,
+  "download_chunk_size": 1048576
+}

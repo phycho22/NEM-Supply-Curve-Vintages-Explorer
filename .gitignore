@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+
+# Local market data, build products, and working space
+/data/**
+!/data/raw/
+!/data/raw/.gitkeep
+!/data/manifests/
+!/data/manifests/.gitkeep
+!/data/processed/
+!/data/processed/.gitkeep
+!/data/logs/
+!/data/logs/.gitkeep
+!/data/work/
+!/data/work/.gitkeep
+*.part
+
+# Local executable packaging outputs
+/build/
+/dist/
