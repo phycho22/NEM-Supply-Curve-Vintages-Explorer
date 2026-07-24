@@ -1,5 +1,65 @@
 # NEM Curve Vintage Explorer
 
+## Start here: open the Windows app
+
+There are only two files you need to know about:
+
+| Your situation | What to double-click |
+|---|---|
+| **First time on this computer** | `Setup NEM Curve Vintage Explorer.cmd`, then `Launch NEM Curve Vintage Explorer.cmd` |
+| **Every time after setup** | `Launch NEM Curve Vintage Explorer.cmd` |
+
+### If the app has already been set up
+
+1. Open the repository folder in File Explorer.
+   - On the owner's current computer, it is `D:\nem_curve_explorer_source`.
+   - On another computer, it is whichever folder you cloned or extracted.
+2. Double-click **`Launch NEM Curve Vintage Explorer.cmd`**.
+3. The launcher window opens. That is all—do not open a Python file and do not
+   type a command.
+
+If the launcher says the application is not set up, close that message and follow
+the first-time instructions below.
+
+### If this is the first time on the computer
+
+1. Make sure **64-bit Python 3.12 or newer** is installed.
+   - Download it from [python.org](https://www.python.org/downloads/windows/) if
+     necessary.
+   - Keep the Python launcher enabled during installation.
+2. Get the project folder if it is not already on the computer:
+   - On GitHub, click the green **Code** button.
+   - Click **Download ZIP**.
+   - In File Explorer, right-click the downloaded ZIP and select **Extract All**.
+   - Open the extracted folder.
+   - Do **not** try to run the application from inside the ZIP.
+3. Double-click **`Setup NEM Curve Vintage Explorer.cmd`**.
+4. Wait until the setup window says:
+
+   ```text
+   Setup is complete.
+   ```
+
+5. Press any key when prompted to close the setup window.
+6. Double-click **`Launch NEM Curve Vintage Explorer.cmd`**.
+
+Setup is normally required only once. Future launches use only the **Launch** file.
+
+### What to click after the launcher opens
+
+1. Choose the **State / NEM region**.
+2. Enter a delivery date as `YYYY-MM-DD`, for example `2026-01-10`.
+3. Click **Download / Build Day** and wait for the successful-build message.
+   - The first build needs internet access and may take several minutes.
+   - Launching the app by itself does not download anything.
+4. Select the completed date under **Locally available delivery days**.
+5. Click **Open Day**.
+6. Select an interval.
+7. Click **Open Interval**.
+
+If no dates appear in the local-days list, that means the selected state/date has
+not been built yet. It does not mean the launcher is broken.
+
 NEM Curve Vintage Explorer is a local Windows desktop research application for
 historical P5 and P30 **regional price-response curves**. The launcher supports the
 five NEM regions: NSW, QLD, VIC, SA, and
@@ -105,7 +165,10 @@ Verify Tkinter before installing the project:
 py -3.12 -m tkinter
 ```
 
-### Simplest double-click setup and launch
+### What the two command files do
+
+The **Start here** section at the top is all a normal user needs. The details below
+explain what happens when those two files are opened.
 
 After cloning or extracting the repository, double-click
 `Setup NEM Curve Vintage Explorer.cmd` once. It finds Python 3.12 or newer, creates
